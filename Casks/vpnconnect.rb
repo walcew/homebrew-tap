@@ -15,7 +15,7 @@ cask "vpnconnect" do
     strategy :github_latest
   end
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "VPN Connect.app"
   binary "#{appdir}/VPN Connect.app/Contents/MacOS/vpnconnect"
