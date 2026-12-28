@@ -1,9 +1,9 @@
 cask "vpnconnect" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.1.0"
-  sha256 arm:   "fc67c152f924daa52a90fb95b973ac4385f6c363d104dbb2807c685ee725b463",
-         intel: "3f56378adade168f2119268aaef80e23d9be65cf983fb554efbe70fee1e224d6"
+  version "1.2.0"
+  sha256 arm:   "fa6ea3e137959f7f0ae6a02fdabbbc4c54b1ccf037cc20545de4aa9e76857a5e",
+         intel: "6a8bc05ea6c806e0be58d02b662c4d318bcfade7d7d4082669e5abb0e105d43c"
 
   url "https://github.com/walcew/vpnconnect/releases/download/v#{version}/VPN.Connect_#{version}_#{arch}.dmg"
   name "VPN Connect"
